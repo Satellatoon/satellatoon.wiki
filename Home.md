@@ -4,11 +4,11 @@ Welcome to the satellatoon wiki
 ### Player
 
 |変数           |データ諸元|データを渡すあいて|
-|:--------------|:---------|:---------|
-|satellite name |satellite |    |
-|energy         |          |satellite? |
-|energymax      |固定 100  |    |
-|色             |固定 playerごと |  |
+|:--------------|:---------|:-----------------|
+|satellite name |satellite |                  |
+|energy         |          |satellite? / GameMaster |
+|energymax      |固定 100  |                  |
+|色             |固定 playerごと |            |
 
 |動作     |
 |:--------|
